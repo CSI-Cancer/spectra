@@ -73,6 +73,10 @@ Machine-specific locations are read from environment variables:
 
 The scripts expect the per-slide caches from which the Zenodo release was exported. To start from the release, map each slide's embeddings and filter scores onto that layout.
 
+## License
+
+USC Research License (USC-RL v4.0); see [LICENSE](LICENSE). Use is permitted for academic research, non-commercial educational and non-profit purposes. Commercial use, including internal research or evaluation by a commercial entity, requires a license from the USC Stevens Center for Innovation (info@stevens.usc.edu).
+
 ## Citation
 
 To be added on publication.
